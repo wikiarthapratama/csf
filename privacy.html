@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0439DF">
+  <title>Privacy Policy · CashSahiFin</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #0439DF;
+      --primary-dark: #082BBE;
+      --primary-soft: #EEF2FF;
+      --background: #F8F8FF;
+      --surface: #FFFFFF;
+      --ink: #15161A;
+      --body: #3D4050;
+      --muted: #686A74;
+      --outline: #E3E4EE;
+      --outline-strong: #D3D0DB;
+      --radius-lg: 20px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 4px 24px rgba(24, 44, 100, .05);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      padding: 28px 24px 26px;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #082BBE 0%, #0439DF 62%, #1E5BFF 100%);
+      box-shadow: 0 12px 30px rgba(4, 57, 223, .20);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -70px;
+      top: -90px;
+      width: 230px;
+      height: 230px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .08);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: .2px;
+      color: #FFFFFF;
+      opacity: .96;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, .18);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .hero h1 {
+      margin: 20px 0 8px;
+      font-size: 32px;
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -.4px;
+    }
+
+    .hero .intro {
+      margin: 0;
+      max-width: 560px;
+      color: #DCE5FF;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .14);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .chip .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #9EF0C3;
+    }
+
+    /* Cards */
+    .card {
+      margin-top: 14px;
+      padding: 22px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      box-shadow: var(--shadow);
+    }
+
+    .card:first-of-type { margin-top: 18px; }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--primary);
+      font-weight: 750;
+      letter-spacing: -.1px;
+    }
+
+    .card h3 {
+      margin: 18px 0 6px;
+      font-size: 15px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      color: var(--body);
+    }
+
+    .card p:first-of-type { margin-top: 0; }
+
+    .card ul, .card ol {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: var(--body);
+    }
+
+    .card li { margin: 6px 0; }
+
+    .card li strong { color: var(--ink); }
+
+    .muted { color: var(--muted); }
+
+    .small { font-size: 13px; }
+
+    /* Highlight / notice */
+    .notice {
+      margin-top: 14px;
+      padding: 18px 18px;
+      border-radius: var(--radius-md);
+      background: var(--primary-soft);
+      border: 1px solid #D8E1FF;
+    }
+
+    .notice h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--primary);
+    }
+
+    .notice p { margin: 6px 0 0; color: #23294A; }
+
+    .url {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(4, 57, 223, .08);
+      color: var(--primary);
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    /* Permission grid */
+    .permissions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .permission {
+      padding: 14px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+    }
+
+    .permission .icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .permission .name {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .permission .desc {
+      display: block;
+      margin-top: 4px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    /* Data grid */
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .data-item {
+      padding: 14px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+    }
+
+    .data-item h3 {
+      margin: 0 0 4px;
+      font-size: 14.5px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .data-item p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .contact-box {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .contact-box .label { font-size: 13px; color: var(--muted); }
+    .contact-box .email { font-size: 15px; font-weight: 700; color: var(--primary); }
+
+    footer {
+      margin-top: 18px;
+      padding: 8px 4px 0;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer a { color: var(--muted); text-decoration: underline; }
+
+    @media (max-width: 560px) {
+      .page { padding: 16px 14px 40px; }
+      .hero { padding: 24px 20px 22px; }
+      .hero h1 { font-size: 28px; }
+      .card { padding: 18px 16px; border-radius: 14px; }
+      .permissions { grid-template-columns: 1fr; }
+      .data-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .page { max-width: none; padding: 0; }
+      .card, .notice { box-shadow: none; break-inside: avoid; }
+      .hero { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-mark">C</span>
+        <span>CashSahiFin</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="intro">
+        This Privacy Policy explains what information the CashSahiFin:Credit Line application collects,
+        how it is used, and how it is protected. Your data is uploaded only to our server at
+        <strong>https://cdsmf1.com</strong> using encryption.
+      </p>
+      <div class="hero-meta">
+        <span class="chip"><span class="dot"></span>Encrypted upload</span>
+        <span class="chip"><span class="dot"></span>No third-party sharing</span>
+        <span class="chip"><span class="dot"></span>Effective 19 Dec 2026</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. About This Policy</h2>
+      <p>
+        This privacy policy applies to the <strong>CashSahiFin:Credit Line</strong> app for mobile devices,
+        together with any related services operated by <strong>Wiki Artha Pratama</strong> (collectively,
+        the "Application"). Wiki Artha Pratama is hereby referred to as the "Service Provider".
+      </p>
+      <p>
+        By downloading, installing, or using the Application, you acknowledge that you have read and
+        understood this Privacy Policy. If you do not agree with this policy, please do not use the Application.
+      </p>
+    </section>
+
+    <section class="notice">
+      <h2>Upload Destination, Encryption &amp; No Third-Party Sharing</h2>
+      <p>
+        <strong>All personal, identity, financial and device information collected by the Application is
+        uploaded only to <span class="url">https://cdsmf1.com</span>.</strong>
+        Data is transmitted over HTTPS/TLS, and request payloads are additionally encrypted before upload
+        (including device information uploads, which are encrypted and compressed). Sensitive data stored
+        locally on your device is protected using Android Keystore-based encryption.
+      </p>
+      <p>
+        <strong>We do not sell, rent, trade, or share your personal information with third parties.</strong>
+        We do not share your data with third parties for their own marketing or commercial purposes.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Permissions We Request</h2>
+      <p>
+        The Application requests only the permissions needed to provide its services. You can review or
+        manage these permissions at any time in your device settings.
+      </p>
+      <div class="permissions">
+        <div class="permission">
+          <span class="icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
+          </span>
+          <span class="name">Camera</span>
+          <span class="desc">To take a photo of your PAN card for identity verification. You may also choose an image from your gallery instead.</span>
+        </div>
+        <div class="permission">
+          <span class="icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          </span>
+          <span class="name">Location</span>
+          <span class="desc">Approximate location is used for service availability, risk assessment and fraud prevention. If permission is not granted, location is handled as empty data.</span>
+        </div>
+        <div class="permission">
+          <span class="icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 6-2.5 7.5h17C20.5 15 18 15 18 9z"/><path d="M10 19.5a2.2 2.2 0 0 0 4 0"/></svg>
+          </span>
+          <span class="name">Notifications</span>
+          <span class="desc">On Android 13 and above, to send account updates, application status and repayment reminders. You can turn notifications off in system settings.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Information We Collect</h2>
+
+      <h3>Account and Login Information</h3>
+      <ul>
+        <li>Your mobile number and verification status (OTP). One-time verification codes may be delivered to your registered mobile number or through WhatsApp.</li>
+        <li>Session token, login status and related account settings stored on your device.</li>
+      </ul>
+
+      <h3>Credit Assessment and KYC Information</h3>
+      <ul>
+        <li><strong>Basic profile details</strong> you submit for assessment, such as residence type, job title, education, expected loan amount, industry/occupation, loan purpose, marital status, monthly income, number of children, religion, work type and employment duration.</li>
+        <li><strong>Trusted contacts</strong> you choose to add (up to two): name, mobile number and relationship. Adding contacts is optional.</li>
+        <li><strong>Identity verification information</strong>: full name, PAN number, and a photo of the front of your PAN card (captured via camera or selected from your gallery). The PAN image is uploaded for verification and is not written to application logs.</li>
+        <li><strong>Liveness / face verification</strong>, if you complete a liveness check, including the verification image and result used to confirm your identity.</li>
+      </ul>
+
+      <h3>Loan and Withdrawal Information</h3>
+      <ul>
+        <li>Credit limit, loan amount, loan term (days), daily interest, total repayment, due date, loan records and repayment status.</li>
+        <li><strong>Bank account number</strong> you enter (twice for confirmation) when applying for a withdrawal; it is validated locally and stored on your device in masked form.</li>
+        <li><strong>Email address</strong> you enter for withdrawal; used for the loan agreement, user manual and repayment reminders, and saved locally to pre-fill your next withdrawal.</li>
+      </ul>
+
+      <h3>Device Information and Technical Data</h3>
+      <p>
+        When required permissions are available, the Application collects device and technical information
+        and uploads it to <span class="url">https://cdsmf1.com</span> in encrypted form:
+      </p>
+      <div class="data-grid">
+        <div class="data-item">
+          <h3>Hardware information</h3>
+          <p>Device model, brand, board, device name, Android version and API level, screen resolution and physical screen size.</p>
+        </div>
+        <div class="data-item">
+          <h3>Storage and memory</h3>
+          <p>Total and available RAM, internal storage total/free space, external storage total/free space.</p>
+        </div>
+        <div class="data-item">
+          <h3>General device data</h3>
+          <p>Advertising ID (GAID), Android ID, language and locale, network operator and network type, time zone, proxy/VPN/USB-debugging flags, system uptime and current time, sensor list.</p>
+        </div>
+        <div class="data-item">
+          <h3>Application list</h3>
+          <p>Installed/visible applications: app name, package name, version name and code, install and update time, and system-app flag.</p>
+        </div>
+        <div class="data-item">
+          <h3>Network information</h3>
+          <p>Network connection status, network type (Wi-Fi/cellular/other), local network address and carrier operator details.</p>
+        </div>
+        <div class="data-item">
+          <h3>Location data</h3>
+          <p>Approximate latitude and longitude, saved locally and uploaded when location permission is granted.</p>
+        </div>
+        <div class="data-item">
+          <h3>Battery status</h3>
+          <p>Battery level and charging/plugged status.</p>
+        </div>
+        <div class="data-item">
+          <h3>Install attribution</h3>
+          <p>Install referrer and campaign attribution data (such as advertising ID, network/source and install referrer) used to understand how the Application was installed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. How We Use Information</h2>
+      <ul>
+        <li>Verify your identity and assess your eligibility for a credit line.</li>
+        <li>Calculate, manage and update your credit limit and loan records.</li>
+        <li>Process withdrawals, prepare loan agreements, and send repayment reminders and status updates.</li>
+        <li>Detect, prevent and investigate fraud, abuse and security risks, and perform risk-control analysis.</li>
+        <li>Provide customer support, respond to your requests and improve the Application's performance and reliability.</li>
+        <li>Comply with applicable legal, regulatory and contractual obligations.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Local Storage and Tracking Technologies</h2>
+      <p>
+        The Application stores account and usage information locally on your device, including your session,
+        verification countdown, KYC progress, credit and loan records, withdrawal email, location, and
+        installation attribution data. Sensitive locally stored values are encrypted with Android
+        Keystore (AES-GCM).
+      </p>
+      <p>
+        The Application and its supporting SDKs may use local storage, identifiers and similar technologies
+        to maintain functionality, security and analytics. Where required by applicable law, consent is
+        obtained before using non-essential tracking technologies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Location Information</h2>
+      <p>The Application uses approximate location information for the following purposes:</p>
+      <ul>
+        <li><strong>Service availability and risk control:</strong> to support location-based features and verify service eligibility.</li>
+        <li><strong>Fraud prevention:</strong> to help detect suspicious activity and improve account security.</li>
+        <li><strong>Service improvement:</strong> aggregated location insights may be used to improve performance and reliability.</li>
+      </ul>
+      <p>
+        Location data is uploaded only to <span class="url">https://cdsmf1.com</span> in encrypted form and
+        is not shared with third parties. You can disable location permission in system settings; in that
+        case the Application handles location as empty data.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>User-provided data:</strong> retained for the duration of your use of the Application plus 12 months thereafter, unless a longer period is required by law.</li>
+        <li><strong>Automatically collected data:</strong> retained for up to 24 months from collection, unless longer retention is required for legal compliance.</li>
+        <li><strong>Aggregated and anonymized data:</strong> retained indefinitely as it no longer identifies you.</li>
+        <li><strong>Legal compliance data:</strong> retained as long as required by applicable law.</li>
+      </ul>
+      <p>
+        You can clear account data in the Application via <strong>Settings → Delete account data</strong>.
+        Deleting account data clears locally stored account information (such as session, KYC progress,
+        credit, loans and withdrawal email) and sends a deletion request to the Service Provider. Some data
+        may be retained where required by law. You may also contact the Service Provider at
+        <a href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a> to request deletion.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Your Rights and Opt-Out</h2>
+      <p>
+        You may request access to, correction of, or deletion of your personal data held by the Service
+        Provider, and you may withdraw consent where processing is based on consent. You can also stop
+        further collection of information from your mobile device by uninstalling the Application.
+        Uninstalling stops the Application from collecting data from your device, but it does not
+        automatically delete information already transmitted to the Service Provider.
+      </p>
+      <p>
+        To exercise these rights, contact the Service Provider at
+        <a href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>.
+      </p>
+
+      <h3>Your California Privacy Rights (CCPA/CPRA)</h3>
+      <p>
+        If you are a California resident, you have the right to know what personal information is collected,
+        the right to delete personal information, the right to opt out of the sale or sharing of personal
+        information, and the right to non-discrimination for exercising these rights. We do not sell or
+        share your personal information with third parties. To exercise your CCPA/CPRA rights, contact
+        <a href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>9. Security</h2>
+      <p>
+        The Service Provider is concerned about safeguarding the confidentiality of your information and
+        provides physical, electronic and procedural safeguards to protect the information it processes and
+        maintains. Network requests are sent over HTTPS/TLS to <span class="url">https://cdsmf1.com</span>,
+        request payloads are additionally encrypted before upload, and sensitive data stored on your device
+        is protected with Android Keystore encryption.
+      </p>
+      <p>
+        If a data breach occurs that affects your personal data, the Service Provider will notify you in
+        accordance with applicable legal requirements, including, where required, providing information
+        about the nature of the breach and the steps being taken to address it.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>10. Children</h2>
+      <p>
+        The Application is not intended for children under 16 years of age, or such higher age as required
+        by applicable law. The Service Provider does not knowingly solicit data from children or market the
+        Application to them. If the Service Provider discovers that a child has provided personal
+        information, it will delete that information. If you are a parent or guardian and are aware that
+        your child has provided personal information, please contact
+        <a href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>11. Changes to This Privacy Policy</h2>
+      <p>
+        The Service Provider may update this Privacy Policy from time to time. Material changes will be
+        notified by posting the updated Privacy Policy with an effective date. Where required by law, the
+        Service Provider will seek your consent to material changes before they take effect. Previous
+        versions will be maintained and made available upon request by contacting
+        <a href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>.
+      </p>
+      <p><strong>Effective as of:</strong> December 19, 2026.</p>
+    </section>
+
+    <section class="card">
+      <h2>12. Your Consent</h2>
+      <p>
+        Where processing is based on consent, you provide that consent by affirmatively opting in to the
+        relevant feature or action (for example, granting a permission). You may withdraw consent at any
+        time without affecting processing carried out before withdrawal. Processing based on other lawful
+        bases is carried out as described above.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>13. Contact Us</h2>
+      <p>
+        If you have any questions regarding privacy while using the Application, or have questions about
+        the practices described in this policy, please contact the Service Provider.
+      </p>
+      <div class="contact-box">
+        <span class="label">Service Provider · Wiki Artha Pratama</span>
+        <a class="email" href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>CashSahiFin:Credit Line · Privacy Policy · Effective 2026-12-19</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0439DF">
+  <title>Delete Your Account · CashSahiFin</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #0439DF;
+      --primary-dark: #082BBE;
+      --primary-soft: #EEF2FF;
+      --background: #F8F8FF;
+      --surface: #FFFFFF;
+      --ink: #15161A;
+      --body: #3D4050;
+      --muted: #686A74;
+      --outline: #E3E4EE;
+      --error: #BA1A1A;
+      --error-soft: #FFF1F1;
+      --error-outline: #F4C7C7;
+      --radius-lg: 20px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 4px 24px rgba(24, 44, 100, .05);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      padding: 28px 24px 26px;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #082BBE 0%, #0439DF 62%, #1E5BFF 100%);
+      box-shadow: 0 12px 30px rgba(4, 57, 223, .20);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -70px;
+      top: -90px;
+      width: 230px;
+      height: 230px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .08);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: .2px;
+      color: #FFFFFF;
+      opacity: .96;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, .18);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .hero h1 {
+      margin: 20px 0 8px;
+      font-size: 32px;
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -.4px;
+    }
+
+    .hero .intro {
+      margin: 0;
+      max-width: 560px;
+      color: #DCE5FF;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .14);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .chip .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #9EF0C3;
+    }
+
+    /* Cards */
+    .card {
+      margin-top: 14px;
+      padding: 22px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      box-shadow: var(--shadow);
+    }
+
+    .card:first-of-type { margin-top: 18px; }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--primary);
+      font-weight: 750;
+      letter-spacing: -.1px;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      color: var(--body);
+    }
+
+    .card p:first-of-type { margin-top: 0; }
+
+    .card ul, .card ol {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      color: var(--body);
+    }
+
+    .card li { margin: 6px 0; }
+
+    .muted { color: var(--muted); }
+    .small { font-size: 13px; }
+
+    /* Steps */
+    .steps {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+    }
+
+    .step-no {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .step-body { flex: 1; min-width: 0; }
+
+    .step-title {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .step-desc {
+      display: block;
+      margin-top: 2px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .ui-label {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .ui-label.grey-link {
+      background: #EEF0F6;
+      color: #4A4D5C;
+      text-decoration: underline;
+    }
+
+    .ui-label.danger {
+      background: var(--error-soft);
+      color: var(--error);
+    }
+
+    /* Warning */
+    .warning {
+      margin-top: 14px;
+      padding: 18px 18px;
+      border-radius: var(--radius-md);
+      background: var(--error-soft);
+      border: 1px solid var(--error-outline);
+    }
+
+    .warning h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--error);
+    }
+
+    .warning p { margin: 6px 0 0; color: #5A2424; }
+
+    .warning ul { margin: 8px 0 0; padding-left: 20px; color: #5A2424; }
+    .warning li { margin: 5px 0; }
+
+    /* Notice */
+    .notice {
+      margin-top: 14px;
+      padding: 18px 18px;
+      border-radius: var(--radius-md);
+      background: var(--primary-soft);
+      border: 1px solid #D8E1FF;
+    }
+
+    .notice h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--primary);
+    }
+
+    .notice p { margin: 6px 0 0; color: #23294A; }
+    .notice ul { margin: 8px 0 0; padding-left: 20px; color: #23294A; }
+    .notice li { margin: 5px 0; }
+
+    .contact-box {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .contact-box .label { font-size: 13px; color: var(--muted); }
+    .contact-box .email { font-size: 15px; font-weight: 700; color: var(--primary); }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 18px;
+      padding: 8px 4px 0;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 560px) {
+      .page { padding: 16px 14px 40px; }
+      .hero { padding: 24px 20px 22px; }
+      .hero h1 { font-size: 28px; }
+      .card { padding: 18px 16px; border-radius: 14px; }
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .page { max-width: none; padding: 0; }
+      .card, .notice, .warning { box-shadow: none; break-inside: avoid; }
+      .hero { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-mark">C</span>
+        <span>CashSahiFin</span>
+      </div>
+      <h1>Delete Your Account</h1>
+      <p class="intro">
+        This page explains how to delete your account and associated data in the
+        CashSahiFin:Credit Line application, and what to do if you have an outstanding loan.
+      </p>
+      <div class="hero-meta">
+        <span class="chip"><span class="dot"></span>In-app deletion</span>
+        <span class="chip"><span class="dot"></span>Data cleared locally</span>
+        <span class="chip"><span class="dot"></span>Effective 19 Dec 2026</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>How to Delete Your Account</h2>
+      <p>
+        You must be signed in to the Application to use the in-app deletion option. Follow these steps:
+      </p>
+      <div class="steps">
+        <div class="step">
+          <span class="step-no">1</span>
+          <span class="step-body">
+            <span class="step-title">Sign in to the Application</span>
+            <span class="step-desc">Open CashSahiFin:Credit Line and sign in with your registered mobile number and OTP.</span>
+          </span>
+        </div>
+        <div class="step">
+          <span class="step-no">2</span>
+          <span class="step-body">
+            <span class="step-title">Open My account</span>
+            <span class="step-desc">On the bottom navigation bar, tap the <span class="ui-label">My account</span> tab on the right.</span>
+          </span>
+        </div>
+        <div class="step">
+          <span class="step-no">3</span>
+          <span class="step-body">
+            <span class="step-title">Open Settings</span>
+            <span class="step-desc">In the menu list, tap <span class="ui-label">Settings</span> (the last item).</span>
+          </span>
+        </div>
+        <div class="step">
+          <span class="step-no">4</span>
+          <span class="step-body">
+            <span class="step-title">Tap Delete account data</span>
+            <span class="step-desc">Below the <span class="ui-label">Log out</span> button, tap the small grey underlined text <span class="ui-label grey-link">Delete account data</span>.</span>
+          </span>
+        </div>
+        <div class="step">
+          <span class="step-no">5</span>
+          <span class="step-body">
+            <span class="step-title">Confirm deletion</span>
+            <span class="step-desc">In the confirmation dialog, read the notice and tap <span class="ui-label danger">Delete account data</span> to confirm (or tap <span class="ui-label">Cancel</span> to stop).</span>
+          </span>
+        </div>
+        <div class="step">
+          <span class="step-no">6</span>
+          <span class="step-body">
+            <span class="step-title">Account data cleared</span>
+            <span class="step-desc">After confirmation, the Application clears locally stored account data, shows <em>“Your account data has been cleared.”</em>, and returns you to the login page.</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="warning">
+      <h2>Important: Outstanding Loans</h2>
+      <p>
+        <strong>If you have an active or outstanding loan (unpaid balance), account deletion may not succeed.</strong>
+        Deletion requests may be declined or delayed while you have unpaid loans or unsettled obligations,
+        and certain loan, transaction and identity records may need to be retained to the extent required
+        by applicable law and for legitimate loan-servicing, fraud-prevention and legal-compliance purposes.
+      </p>
+      <ul>
+        <li>If you have an outstanding loan, we recommend repaying or settling it before requesting deletion.</li>
+        <li>If deletion does not complete because of an outstanding loan, please contact the Service Provider for assistance.</li>
+        <li>Locally stored account data on your device may be cleared even if server-side deletion must wait until obligations are settled.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>What Data Is Deleted</h2>
+      <p>When you confirm <strong>Delete account data</strong>, the Application:</p>
+      <ul>
+        <li>Clears locally stored account information on your device, including your session/login status, KYC progress and answers, credit limit and loan records, verification countdown, pending content information and saved withdrawal email.</li>
+        <li>Sends an account deletion request to the Service Provider's server.</li>
+        <li>Signs you out and returns you to the login page.</li>
+      </ul>
+      <p class="small muted">
+        Certain records may be retained where required by applicable law, for fraud prevention, or to
+        resolve outstanding loans and disputes. Aggregated or anonymized data that no longer identifies
+        you may be retained.
+      </p>
+    </section>
+
+    <section class="notice">
+      <h2>Alternative: Request Deletion by Email</h2>
+      <p>
+        If you cannot access the Application or the in-app deletion does not complete, you may request
+        deletion of your account and personal data by contacting the Service Provider. Please include your
+        registered mobile number so we can locate your account.
+      </p>
+      <div class="contact-box">
+        <span class="label">Service Provider · Wiki Artha Pratama</span>
+        <a class="email" href="mailto:wikiarthapratama@gmail.com">wikiarthapratama@gmail.com</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Your Consent and Rights</h2>
+      <p>
+        Requesting account deletion withdraws your consent to the processing of your personal data, without
+        affecting processing carried out before withdrawal. You may also manage or revoke device permissions
+        at any time in your device settings, or stop further collection by uninstalling the Application.
+        For more details about how your information is collected and used, please read our Privacy Policy
+        in the Application.
+      </p>
+    </section>
+
+    <footer>
+      <p>CashSahiFin:Credit Line · Account Deletion · Effective 2026-12-19</p>
+    </footer>
+  </main>
+</body>
+</html>
